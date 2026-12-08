@@ -1,4 +1,4 @@
-name: Clone Quiz test
+name: Clone Quiz test bot
 
 on:
   schedule:
